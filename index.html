@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заметка — личный блокнот</title>
+<meta name="description" content="Записывайте планы и вычисляйте квадрат числа даже без интернета.">
+<meta name="theme-color" content="#174d46">
+<link rel="manifest" href="./manifest.json"><link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body><main>
+<header><h1>Заметка</h1><span id="net"></span></header>
+<section><label for="note">Моя заметка</label>
+<textarea id="note" rows="4" placeholder="Что нужно сделать?"></textarea>
+<small>Текст сохраняется на этом устройстве</small></section>
+<section><label for="number">Квадрат числа</label>
+<form><input id="number" type="number" value="7" required min="-46340" max="46340">
+<button id="calc" disabled>Вычислить квадрат (Wasm)</button>
+<output aria-live="polite"></output></form></section>
+<footer><span id="status" role="status">Регистрация…</span>
+<button id="update">Проверить обновления</button></footer>
+</main></body></html>
